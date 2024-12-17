@@ -22,7 +22,7 @@
 
 🤔 단잠은 왜 이런 기술이 선택되었을 까?   
 <ul>
-        <li><a href="https://github.com/danjam/wiki"> 단잠의 마이그레이션</a> </li>
+        <li><a href="https://github.com/Saeongjima/danjam/wiki/%F0%9F%92%AD-%EB%8B%A8%EC%9E%A0%EC%9D%98-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98"> 단잠의 마이그레이션</a> </li>
         <li><a href="https://github.com/danjam/wiki"> 전체 아키텍처</a> </li>
         <li><a href="https://github.com/danjam/wiki"> Backend</a> </li>
 </ul>
