@@ -9,7 +9,7 @@
 
 🗣 Ground Rule
 
-<ul> <li><a href="https://github.com/danjam/wiki"> 팀 규칙</a> </li>  </ul>
+<ul> <li><a href="https://github.com/Saeongjima/danjam/wiki/%F0%9F%92%AD-%ED%8C%80-%EA%B7%9C%EC%B9%99"> 팀 규칙</a> </li>  </ul>
 <br>
 
 ✏️ Conventions
