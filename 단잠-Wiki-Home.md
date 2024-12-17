@@ -42,7 +42,7 @@
     </td>
     <td align="center">
       팀원 <br>
-      🐰<a href="https://github.com/ryudain">유다인</a>
+      🐰<a href="https://github.com/ryudain05">유다인</a>
     </td>
     <td align="center">
       팀원 <br>
