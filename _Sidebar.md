@@ -1,31 +1,41 @@
-<h1> 💭Ground Rule </h1>
-    <ul>
-        <li><a href="https://github.com/danjam/wiki"> 📄 팀 소개</a> </li>
-        <li><a href="https://github.com/danjam/wiki"> 🎬 프로젝트 소개</a> </li>
-        <li><a href="https://github.com/danjam/wiki"> 🪶 Git Branch 전략</a> </li>
-        <li><a href="https://github.com/danjam/wiki"> 📝 커밋 컨벤션</a> </li>
-        <details>
-           <summary>
-             코드 컨벤션
-           </summary>
+     
+<h1> ✨단잠 </h1>
+ <ul>
+      <li><a href="https://github.com/danjam/wiki"> 팀 소개</a> </li>
+      <li><a href="https://github.com/danjam/wiki"> 프로젝트 소개</a> </li>
+      <li><a href="https://github.com/danjam/wiki"> 디자인 </a> </li>       
+ </ul>
+<br>
+
+🗣 Ground Rule
+
+<ul> <li><a href="https://github.com/danjam/wiki"> 팀 규칙</a> </li>  </ul>
+<br>
+
+✏️ Conventions
            <ul>
-               <li><a href="https://github.com/danjam/wiki">📝 백엔드 컨벤션</a></li>
-           </ul>
-            <ul>
-              <li><a href="https://github.com/danjam/wiki">📝 프론트 컨벤션</a></li>
-            </ul>
-        </details>
-    </ul>
+               <li><a href="https://github.com/danjam/wiki">백엔드 컨벤션</a></li>
+               <li><a href="https://github.com/danjam/wiki">커밋 컨벤션</a> </li>
+               <li><a href="https://github.com/danjam/wiki">Git Branch 전략</a> </li>
+           </ul>   
+<br>
 
-<h1> 💭기획 문서 </h1>
-      <li><a href="https://github.com/danjam/wiki"> 👤 유저 시나리오 </a></li>
-      <li><a href="https://github.com/danjam/wiki"> 🔨 기능 명세서 </a></li>
+🤔 단잠은 왜 이런 기술이 선택되었을 까?   
+<ul>
+        <li><a href="https://github.com/danjam/wiki"> 단잠의 마이그레이션</a> </li>
+        <li><a href="https://github.com/danjam/wiki"> 전체 아키텍처</a> </li>
+        <li><a href="https://github.com/danjam/wiki"> Backend</a> </li>
+</ul>
 
-<h1> 💭개발 문서 </h1>
-    <ul>
-        <li><a href="https://github.com/danjam/wiki"> ⚒️ 기술 스택</a> </li>
-        <li><a href="https://github.com/danjam/wiki"> 🗒️ API 명세서</a> </li>
-        <li><a href="https://github.com/danjam/wiki"> ⚠️ API HTTP 응답 코드 및 에러코드 명세</a> </li>
-        <li><a href="https://github.com/danjam/wiki"> 💻 전체 아키텍처</a> </li>
-        <li><a href="https://github.com/danjam/wiki"> ✒️ ERD</a> </li>
-    </ul>
+<br>
+
+⚒️ 단잠 블로그
+<ul>
+        <li><a href="https://ryudain.tistory.com/34"> 알림 도입기 (feat. AMQP, RabbitMQ, SSE) [1편]</a> </li>
+        <li><a href="https://ryudain.tistory.com/37"> SSE와 RabbitMQ를 이용한 알림 도입기 [2편] </a> </li>
+        <li><a href="https://ryudain.tistory.com/35"> 주석 처리에 관한 고찰 (feat. Swagger, 커스텀 어노테이션) </a> </li>
+        <li><a href="https://ryudain.tistory.com/39"> 모놀리식 아키텍처에서 MSA 로 마이그레이션 과정 [1편] </a> </li>
+        <li><a href="https://nakangmin.tistory.com/18"> 깃 컨벤션 맞추기 </a> </li>
+        <li><a href="https://https://nakangmin.tistory.com/8"> 단잠 개인정보 처리방침 </a> </li>
+</ul>
+    
