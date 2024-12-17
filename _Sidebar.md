@@ -2,8 +2,8 @@
 <h1> ✨단잠 </h1>
  <ul>
       <li><a href="https://github.com/Saeongjima/danjam/wiki/%F0%9F%92%AD-%ED%8C%80-%EC%86%8C%EA%B0%9C"> 팀 소개</a> </li>
-      <li><a href="https://github.com/danjam/wiki"> 프로젝트 소개</a> </li>
-      <li><a href="https://github.com/danjam/wiki"> 디자인 </a> </li>       
+      <li><a href="https://github.com/Saeongjima/danjam/wiki"> 프로젝트 소개</a> </li>
+      <li><a href="https://github.com/Saeongjima/danjam/wiki"> 디자인 </a> </li>       
  </ul>
 <br>
 
@@ -14,9 +14,9 @@
 
 ✏️ Conventions
            <ul>
-               <li><a href="https://github.com/danjam/wiki">백엔드 컨벤션</a></li>
-               <li><a href="https://github.com/danjam/wiki">커밋 컨벤션</a> </li>
-               <li><a href="https://github.com/danjam/wiki">Git Branch 전략</a> </li>
+               <li><a href="https://github.com/Saeongjima/danjam/wiki">백엔드 컨벤션</a></li>
+               <li><a href="https://github.com/Saeongjima/danjam/wiki/%F0%9F%92%AD%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98">커밋 컨벤션</a> </li>
+               <li><a href="https://github.com/Saeongjima/danjam/wiki">Git Branch 전략</a> </li>
            </ul>   
 <br>
 
