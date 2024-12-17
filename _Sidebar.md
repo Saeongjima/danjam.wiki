@@ -36,6 +36,6 @@
         <li><a href="https://ryudain.tistory.com/35"> 주석 처리에 관한 고찰 (feat. Swagger, 커스텀 어노테이션) </a> </li>
         <li><a href="https://ryudain.tistory.com/39"> 모놀리식 아키텍처에서 MSA 로 마이그레이션 과정 [1편] </a> </li>
         <li><a href="https://nakangmin.tistory.com/18"> 깃 컨벤션 맞추기 </a> </li>
-        <li><a href="https://https://nakangmin.tistory.com/8"> 단잠 개인정보 처리방침 </a> </li>
+        <li><a href="https://nakangmin.tistory.com/8"> 단잠 개인정보 처리방침 </a> </li>
 </ul>
     
