@@ -1,4 +1,3 @@
-# 단잠 Wiki
 ![image](https://github.com/user-attachments/assets/e5c8aa68-8df6-4d36-b678-5a432a1bbcbd)
 
 # ✨ Team: Saeongjima
