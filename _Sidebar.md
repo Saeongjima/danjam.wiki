@@ -1,7 +1,7 @@
      
 <h1> ✨단잠 </h1>
  <ul>
-      <li><a href="https://github.com/danjam/wiki"> 팀 소개</a> </li>
+      <li><a href="https://github.com/Saeongjima/danjam/wiki/%F0%9F%92%AD-%ED%8C%80-%EC%86%8C%EA%B0%9C"> 팀 소개</a> </li>
       <li><a href="https://github.com/danjam/wiki"> 프로젝트 소개</a> </li>
       <li><a href="https://github.com/danjam/wiki"> 디자인 </a> </li>       
  </ul>
