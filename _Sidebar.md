@@ -15,7 +15,7 @@
 ✏️ Conventions
            <ul>
                <li><a href="https://github.com/Saeongjima/danjam/wiki/%F0%9F%92%AD-BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">BE 코드 컨벤션</a></li>
-               <li><a href="https://github.com/Saeongjima/danjam/wiki/%F0%9F%92%AD%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98">커밋 컨벤션</a> </li>
+               <li><a href="https://github.com/Saeongjima/danjam/wiki/%F0%9F%92%AD-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98">커밋 컨벤션</a> </li>
                <li><a href="https://github.com/Saeongjima/danjam/wiki/%F0%9F%92%AD-Git-branch-%EC%A0%84%EB%9E%B5">Git Branch 전략</a> </li>
            </ul>   
 <br>
