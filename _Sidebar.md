@@ -40,7 +40,7 @@
 
 **대연**   
 <ul>
-        <li><a href="https://agongstory.tistory.com/29"> 모놀리식 아키텍처에서 MSA 로 마이그레이션 과정 [1편] </a> </li>
+        <li><a href="https://agongstory.tistory.com/29"> [단잠] MSA로 마이그레이션 하다 </a> </li>
   <br>
 </ul>
 
