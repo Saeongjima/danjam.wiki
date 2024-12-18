@@ -29,14 +29,29 @@
 
 <br>
 
-⚒️ 단잠 블로그
+⚒️ 단잠 블로그   
+<br>
+
+**강민**
+<ul>
+        <li><a href="https://nakangmin.tistory.com/18"> 깃 컨벤션 맞추기 </a> </li>
+        <li><a href="https://nakangmin.tistory.com/8"> 단잠 개인정보 처리방침 </a> </li>   
+  <br>
+</ul>
+
+**대연**   
+<ul>
+        <li><a href="https://agongstory.tistory.com/29"> 모놀리식 아키텍처에서 MSA 로 마이그레이션 과정 [1편] </a> </li>
+  <br>
+</ul>
+
+**다인**
 <ul>
         <li><a href="https://ryudain.tistory.com/34"> 알림 도입기 (feat. AMQP, RabbitMQ, SSE) [1편]</a> </li>
         <li><a href="https://ryudain.tistory.com/37"> SSE와 RabbitMQ를 이용한 알림 도입기 [2편] </a> </li>
         <li><a href="https://ryudain.tistory.com/35"> 주석 처리에 관한 고찰 (feat. Swagger, 커스텀 어노테이션) </a> </li>
-        <li><a href="https://ryudain.tistory.com/39"> 모놀리식 아키텍처에서 MSA 로 마이그레이션 과정 [1편] </a> </li>
-        <li><a href="https://nakangmin.tistory.com/18"> 깃 컨벤션 맞추기 </a> </li>
-        <li><a href="https://nakangmin.tistory.com/8"> 단잠 개인정보 처리방침 </a> </li>   
+        <li><a href="https://ryudain.tistory.com/39"> 모놀리식 아키텍처에서 MSA 로 마이그레이션 과정 [1편] </a> </li>  
+        <li><a href="https://ryudain.tistory.com/41"> Git Branch 전략 </a> </li>   
   <br>
 </ul>
     
