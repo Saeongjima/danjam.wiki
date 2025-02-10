@@ -46,7 +46,7 @@
     </td>
     <td align="center">
       팀원 <br>
-      🐶<a href="https://github.com/ksb-hub">김석범</a>
+      🐶<a href="https://github.com/High-Quality-Coffee">박규원</a>
     </td>
   </tr>
 </table>
